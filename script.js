@@ -2,7 +2,7 @@
    1. CONFIGURATION (UPDATE YOUR WHATSAPP NUMBER HERE)
 ========================================================================== */
 // Enter your WhatsApp number with country code, no "+" or spaces (e.g. "17205550199")
-const ARTIST_WHATSAPP_NUMBER = "";
+const ARTIST_WHATSAPP_NUMBER = "15155145474";
 
 /* ==========================================================================
    2. MULTI-LANGUAGE DICTIONARY (ENGLISH, FRENCH, SWAHILI)
@@ -212,7 +212,7 @@ if (bookingForm) {
             `*Details:* ${details}`;
 
         const baseUrl = ARTIST_WHATSAPP_NUMBER
-            ? `https://wa.me{ARTIST_WHATSAPP_NUMBER}`
+            ? `https://wa.me/${ARTIST_WHATSAPP_NUMBER}`
             : `https://wa.me`;
 
         const whatsappUrl = `${baseUrl}?text=${encodeURIComponent(message)}`;
